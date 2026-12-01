@@ -1,0 +1,29 @@
+Frontend
+
+React
+Vite
+Tailwind CSS
+Axios
+React Router
+Framer Motion
+
+Backend
+
+FastAPI
+Python
+SQLAlchemy
+Pydantic
+JWT
+
+Database
+
+PostgreSQL
+AI
+Sentence Transformers
+spaCy
+pgvector (or FAISS initially)
+LLM
+Deployment
+Vercel
+Render
+Neon PostgreSQL
